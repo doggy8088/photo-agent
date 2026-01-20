@@ -9,7 +9,7 @@
     "dev": "tsx src/index.ts"
   },
   "dependencies": {
-    "@github/copilot-sdk": "^0.1.14"
+    "@github/copilot-sdk": "0.1.15-preview.0"
   },
   "devDependencies": {
     "@types/node": "^22.13.5",
